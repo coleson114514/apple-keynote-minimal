@@ -109,6 +109,15 @@ apple-keynote-minimal/
 | 转场 | 仅淡出 fade |
 | 装饰 | 无图形、无边框、无无关图标 |
 
+## 视觉预览
+
+| | |
+|---|---|
+| ![cover](docs/preview/slide-01.png) | ![statement](docs/preview/slide-02.png) |
+| ![stat](docs/preview/slide-03.png) | ![list](docs/preview/slide-04.png) |
+| ![split](docs/preview/slide-05.png) | ![quote](docs/preview/slide-06.png) |
+| ![closing](docs/preview/slide-07.png) | |
+
 ## 示例 deck
 
 `examples/launch.spec.json` 是一份 7 页示例，覆盖全部七种版式。
