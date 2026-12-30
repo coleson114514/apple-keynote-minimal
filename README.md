@@ -1,5 +1,9 @@
 # apple-keynote-minimal
 
+[![CI](https://github.com/coleson114514/apple-keynote-minimal/actions/workflows/ci.yml/badge.svg)](https://github.com/coleson114514/apple-keynote-minimal/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/coleson114514/apple-keynote-minimal)](https://github.com/coleson114514/apple-keynote-minimal/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 > Apple-keynote-style minimal dark deck generator — 高对比度极简演示文稿，产出可编辑的 `.pptx`。
 
 生成苹果发布会风格的演示文稿：纯黑 / 径向暗角背景，纯白大字，大量留白，
