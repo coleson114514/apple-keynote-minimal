@@ -1,0 +1,57 @@
+{
+  "title": "Apple Keynote Minimal — 示例",
+  "subtitle": "暗色高对比极简演示规格示例",
+  "author": "apple-keynote-minimal",
+  "company": "",
+  "accent": "00A1FF",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "KEYNOTE MINIMAL",
+      "title": "一个字，也足够",
+      "subtitle": "每一页只讲一件事"
+    },
+    {
+      "type": "statement",
+      "text": "黑色是最安静的颜色"
+    },
+    {
+      "type": "stat",
+      "value": "35%",
+      "label": "文字占画面的上限",
+      "accent": true
+    },
+    {
+      "type": "list",
+      "title": "四条硬约束",
+      "items": [
+        "背景纯黑或径向暗角",
+        "文字纯白与浅银灰",
+        "每页只承载一个核心信息",
+        "转场只用淡出"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "两种背景",
+      "left": {
+        "heading": "纯黑",
+        "body": "适合数据密集的页面，元素之间靠留白分隔。"
+      },
+      "right": {
+        "heading": "径向暗角",
+        "body": "适合叙事性页面，中心略亮把视线压回主标题。"
+      }
+    },
+    {
+      "type": "quote",
+      "quote": "留白不是空的，是让内容有地方站",
+      "attribution": "APPLE KEYNOTE MINIMAL"
+    },
+    {
+      "type": "closing",
+      "title": "开始你的下一场演示",
+      "cta": "生成 PPTX"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "apple-keynote-minimal",
+  "version": "1.0.0",
+  "description": "Apple-keynote-style minimal dark deck generator (PPTX via PptxGenJS)",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coleson114514/apple-keynote-minimal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/coleson114514/apple-keynote-minimal/issues"
+  },
+  "homepage": "https://github.com/coleson114514/apple-keynote-minimal#readme",
+  "scripts": {
+    "build:example": "node skills/apple-keynote-minimal/scripts/build.mjs examples/launch.spec.json -o examples/output/launch.pptx",
+    "verify:example": "node skills/apple-keynote-minimal/scripts/verify.mjs examples/launch.spec.json examples/output/launch.pptx",
+    "check": "npm run build:example && npm run verify:example"
+  },
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "pptxgenjs": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
